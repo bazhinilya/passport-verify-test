@@ -1,0 +1,15 @@
+{
+  "orderId": "ORD-2026-001",
+  "customerName": "Ivan Petrov",
+  "amount": 12500.50,
+  "currency": "RUB",
+  "items": [
+    {
+      "sku": "ITEM-001",
+      "name": "Passport Service",
+      "quantity": 1,
+      "price": 12500.50
+    }
+  ],
+  "timestamp": "2026-11-27T10:00:00Z"
+}

@@ -1,0 +1,14 @@
+[versions]
+kafka = "3.9.0"
+jackson = "2.18.2"
+awaitility = "4.3.0"
+allure = "2.29.1"
+
+[libraries]
+kafka-clients = { module = "org.apache.kafka:kafka-clients", version.ref = "kafka" }
+jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson" }
+awaitility = { module = "org.awaitility:awaitility", version.ref = "awaitility" }
+allure-junit5 = { module = "io.qameta.allure:allure-junit5", version.ref = "allure" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version = "2.4.10" }
